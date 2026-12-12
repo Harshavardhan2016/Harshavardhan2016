@@ -4,6 +4,11 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/harshavardhan162000/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
 <a href="https://github.com/Harshavardhan2016?tab=repositories"><img alt="GitHub projects" src="https://img.shields.io/badge/GitHub-Explore_projects-24292f?style=for-the-badge&logo=github"></a>
+<a href="mailto:harshavardhan.bathsala@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.hackerrank.com/harshavardhan_42?hr_r=1"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-Practice-16803C?style=for-the-badge&logo=hackerrank&logoColor=white"></a>
+</p>
+<p align="center">
+<a href="https://github.com/Harshavardhan2016"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=Harshavardhan2016&amp;label=Profile%20views&amp;color=0e7490&amp;style=flat-square"></a>
 </p>
 
 ---
