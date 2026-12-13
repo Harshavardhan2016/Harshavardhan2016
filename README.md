@@ -1,4 +1,4 @@
-<h1 align="center">Harsha Vardhan</h1>
+<h1 align="center">Harsha Vardhan <img src="https://media.giphy.com/media/oEuOH7aNSRht4Jx4K9/giphy.gif" width="45" alt="Hello"></h1>
 <h3 align="center">Data & ML Engineer | Cloud Data Platforms | Generative AI</h3>
 <p align="center">Turning raw data into reliable pipelines, intelligent models and meaningful insights.</p>
 <p align="center">
@@ -15,11 +15,15 @@
 
 ## About me
 
+<img align="right" src="https://media.giphy.com/media/IUNycHoVqvLDowiiam/giphy.gif" width="180" alt="Coding animation">
+
 I'm a data and machine learning engineer with experience in cloud-native data pipelines, predictive modeling, distributed processing and production automation. I hold a Master's in Data Science from Lewis University.
 
 - Building scalable ETL workflows and event-driven data platforms on AWS.
 - Applying machine learning and statistical analysis to real-world business problems.
 - Exploring open lakehouse architectures, vector search and retrieval-augmented generation (RAG).
+
+<br clear="all">
 
 ## Engineering toolkit
 
@@ -76,4 +80,6 @@ flowchart LR
 ---
 
 <p align="center"><strong>Build reliable systems. Learn continuously. Make data useful.</strong></p>
-<p align="center">Open to collaboration in Data Engineering, Machine Learning and Applied AI.<br><a href="https://www.linkedin.com/in/harshavardhan162000/">Let's connect on LinkedIn</a></p>
+<h3 align="center">Ping me!</h3>
+<p align="center"><img src="https://media.giphy.com/media/JEGYjdkm6G9mcpyOSG/giphy.gif" width="90" alt="Say hello"></p>
+<p align="center">Open to collaboration in Data Engineering, Machine Learning and Applied AI.<br><a href="https://www.linkedin.com/in/harshavardhan162000/">Let's connect on LinkedIn</a> · <a href="mailto:harshavardhan.bathsala@gmail.com">Send me an email</a></p>
